@@ -67,3 +67,21 @@
   #tbPublications .publication-item[hidden] { display: grid !important; }
   #tbPublications .publication-item { break-inside: avoid; }
 }
+
+/* Center the 13:30 session in the full-length GAIR program. */
+.gair-agenda {
+  display: block;
+  align-self: center;
+  width: min(100%, 240px);
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 4px 4px 8px #888;
+}
+.gair-agenda:hover { border-bottom: none; }
+.gair-agenda img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1080 / 470;
+  object-fit: cover;
+}
