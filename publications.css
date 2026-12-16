@@ -68,17 +68,15 @@
   #tbPublications .publication-item { break-inside: avoid; }
 }
 
-.gair-speaker {
+.gair-banner {
   align-self: center;
   width: min(100%, 240px);
-  text-align: center;
 }
-.gair-speaker:hover { border-bottom: none; }
-.gair-speaker img {
+.gair-banner:hover { border-bottom: none; }
+.gair-banner img {
   display: block;
-  max-width: 100%;
+  width: 100%;
   height: auto;
-  margin: 0 auto;
   border-radius: 5px;
   box-shadow: 0 2px 8px #0002;
 }
